@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>800</width>
-    <height>600</height>
+    <height>481</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -20,17 +20,17 @@
    <widget class="QLabel" name="label_6">
     <property name="geometry">
      <rect>
-      <x>340</x>
-      <y>90</y>
+      <x>-10</x>
+      <y>-10</y>
       <width>893</width>
-      <height>517</height>
+      <height>611</height>
      </rect>
     </property>
     <property name="text">
      <string/>
     </property>
     <property name="pixmap">
-     <pixmap>../../../../../PTA15/SPCK/app/assets/anh.jpg</pixmap>
+     <pixmap>../../../../PTA15/SPCK/app/assets/anh.jpg</pixmap>
     </property>
     <property name="alignment">
      <set>Qt::AlignCenter</set>
@@ -39,10 +39,10 @@
    <widget class="QWidget" name="verticalLayoutWidget">
     <property name="geometry">
      <rect>
-      <x>10</x>
-      <y>130</y>
-      <width>331</width>
-      <height>461</height>
+      <x>160</x>
+      <y>0</y>
+      <width>461</width>
+      <height>481</height>
      </rect>
     </property>
     <layout class="QVBoxLayout" name="verticalLayout">
@@ -56,7 +56,11 @@
         </font>
        </property>
        <property name="styleSheet">
-        <string notr="true">background-color: rgb(255, 255, 255);</string>
+        <string notr="true">QWidget {
+	background-color: transparent   ;
+	border-radius: 15px;
+}
+</string>
        </property>
        <property name="text">
         <string>Signup</string>
@@ -73,7 +77,11 @@
         </font>
        </property>
        <property name="styleSheet">
-        <string notr="true">background-color: rgb(255, 255, 255);</string>
+        <string notr="true">QWidget {
+	background-color: transparent   ;
+	border-radius: 15px;
+}
+</string>
        </property>
        <property name="text">
         <string>email</string>
@@ -81,7 +89,7 @@
       </widget>
      </item>
      <item>
-      <widget class="QLineEdit" name="email">
+      <widget class="QLineEdit" name="txtEmail">
        <property name="font">
         <font>
          <pointsize>30</pointsize>
@@ -90,7 +98,14 @@
         </font>
        </property>
        <property name="styleSheet">
-        <string notr="true">background-color: rgb(255, 255, 255);</string>
+        <string notr="true">QWidget {
+	background-color: transparent   ;
+	border-radius: 15px;
+}
+</string>
+       </property>
+       <property name="placeholderText">
+        <string>enter</string>
        </property>
       </widget>
      </item>
@@ -104,7 +119,11 @@
         </font>
        </property>
        <property name="styleSheet">
-        <string notr="true">background-color: rgb(255, 255, 255);</string>
+        <string notr="true">QWidget {
+	background-color: transparent   ;
+	border-radius: 15px;
+}
+</string>
        </property>
        <property name="text">
         <string>username</string>
@@ -112,7 +131,7 @@
       </widget>
      </item>
      <item>
-      <widget class="QLineEdit" name="username">
+      <widget class="QLineEdit" name="txtUsername">
        <property name="font">
         <font>
          <pointsize>30</pointsize>
@@ -121,8 +140,14 @@
         </font>
        </property>
        <property name="styleSheet">
-        <string notr="true">
-background-color: rgb(255, 255, 255);</string>
+        <string notr="true">QWidget {
+	background-color: transparent   ;
+	border-radius: 15px;
+}
+</string>
+       </property>
+       <property name="placeholderText">
+        <string>enter</string>
        </property>
       </widget>
      </item>
@@ -136,7 +161,11 @@ background-color: rgb(255, 255, 255);</string>
         </font>
        </property>
        <property name="styleSheet">
-        <string notr="true">background-color: rgb(255, 255, 255);</string>
+        <string notr="true">QWidget {
+	background-color: transparent   ;
+	border-radius: 15px;
+}
+</string>
        </property>
        <property name="text">
         <string>password</string>
@@ -148,15 +177,25 @@ background-color: rgb(255, 255, 255);</string>
        <property name="font">
         <font>
          <pointsize>30</pointsize>
-         <weight>75</weight>
-         <bold>true</bold>
+         <weight>50</weight>
+         <bold>false</bold>
         </font>
        </property>
        <property name="styleSheet">
-        <string notr="true">background-color: rgb(255, 255, 255);</string>
+        <string notr="true">QWidget {
+	background-color: transparent   ;
+	border-radius: 15px;
+}
+</string>
+       </property>
+       <property name="frame">
+        <bool>true</bool>
        </property>
        <property name="echoMode">
         <enum>QLineEdit::Password</enum>
+       </property>
+       <property name="placeholderText">
+        <string>enter</string>
        </property>
       </widget>
      </item>
@@ -170,7 +209,11 @@ background-color: rgb(255, 255, 255);</string>
         </font>
        </property>
        <property name="styleSheet">
-        <string notr="true">background-color: rgb(255, 255, 255);</string>
+        <string notr="true">QWidget {
+	background-color: transparent   ;
+	border-radius: 15px;
+}
+</string>
        </property>
        <property name="text">
         <string>confirm password</string>
@@ -178,21 +221,28 @@ background-color: rgb(255, 255, 255);</string>
       </widget>
      </item>
      <item>
-      <widget class="QLineEdit" name="confirmPassword">
+      <widget class="QLineEdit" name="txtPassword">
        <property name="font">
         <font>
          <pointsize>30</pointsize>
-         <weight>75</weight>
-         <bold>true</bold>
+         <weight>50</weight>
+         <bold>false</bold>
         </font>
        </property>
        <property name="styleSheet">
-        <string notr="true">background-color: rgb(255, 255, 255);</string>
+        <string notr="true">QWidget {
+	background-color: transparent   ;
+	border-radius: 15px;
+}
+</string>
+       </property>
+       <property name="placeholderText">
+        <string>enter</string>
        </property>
       </widget>
      </item>
      <item>
-      <widget class="QPushButton" name="signup_btn">
+      <widget class="QPushButton" name="btnRegister">
        <property name="font">
         <font>
          <pointsize>20</pointsize>
@@ -201,15 +251,18 @@ background-color: rgb(255, 255, 255);</string>
         </font>
        </property>
        <property name="styleSheet">
-        <string notr="true">*{
-background-color: white;
+        <string notr="true">QWidget {
+	background-color: #002bff   ;
+	border-radius: 15px;
 }
-QLineEdit{
- background-color:#fa0000  ;
-	border: none;
-	border-bottom: 1px solid black;
-	padding: 3px 5px;
-}</string>
+QWidget:hover {
+	background-color:transparent ;
+	color: #FFFFFF;
+}
+
+	QLabel, QPushButton {
+		background-color:transparent;
+	}</string>
        </property>
        <property name="text">
         <string>signup</string>
@@ -217,14 +270,25 @@ QLineEdit{
       </widget>
      </item>
      <item>
-      <widget class="QPushButton" name="login_btn">
+      <widget class="QPushButton" name="btn_Login">
        <property name="font">
         <font>
          <pointsize>15</pointsize>
         </font>
        </property>
        <property name="styleSheet">
-        <string notr="true">background-color: rgb(255, 255, 255);</string>
+        <string notr="true">QWidget {
+	background-color: #002bff   ;
+	border-radius: 15px;
+}
+QWidget:hover {
+	background-color:transparent ;
+	color: #FFFFFF;
+}
+
+	QLabel, QPushButton {
+		background-color:transparent;
+	}</string>
        </property>
        <property name="text">
         <string>Already had account? Login here</string>
