@@ -10,7 +10,7 @@ def load_data():
         return json.load(file)
  
  
-class login(QMainWindow):
+class Login(QMainWindow):
     def __init__(self):
         super().__init__()
         uic.loadUi(r"D:\Đặt hàng\SP\app\ui\login.ui", self)
@@ -80,9 +80,9 @@ class main(QMainWindow):
  
  
 app = QApplication(sys.argv)
-r_login = login()
+r_Login = Login()
 r_register = Register()
-r_login.show()
+r_Login.show()
 r_main = main()
 app.exec()
  

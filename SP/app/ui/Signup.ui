@@ -14,23 +14,26 @@
    <string>MainWindow</string>
   </property>
   <property name="styleSheet">
-   <string notr="true">background: #00D4FF</string>
+   <string notr="true"/>
   </property>
   <widget class="QWidget" name="centralwidget">
    <widget class="QLabel" name="label_6">
     <property name="geometry">
      <rect>
-      <x>-10</x>
-      <y>-10</y>
+      <x>-60</x>
+      <y>0</y>
       <width>893</width>
       <height>611</height>
      </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
     </property>
     <property name="text">
      <string/>
     </property>
     <property name="pixmap">
-     <pixmap>../../../../PTA15/SPCK/app/assets/anh.jpg</pixmap>
+     <pixmap>../assets/anh.jpg</pixmap>
     </property>
     <property name="alignment">
      <set>Qt::AlignCenter</set>
